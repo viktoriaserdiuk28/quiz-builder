@@ -1,0 +1,44 @@
+.quizzes-component {
+  font-family: Poppins, sans-serif;
+}
+.quizzes-component h1 {
+  text-align: center;
+}
+.quizzes-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-direction: row;
+}
+.quizzes-text {
+  text-decoration: none;
+  font-size: 18px;
+  color: #fff;
+  border-radius: 5px;
+  background-color: #8c5053;
+  padding: 10px;
+}
+.quizzes-card {
+  border: 1px solid #8c6a6c;
+  border-radius: 10px;
+  padding: 10px;
+}
+.quizzes-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.quizzes-card button {
+  border-radius: 5px;
+  color: #fff;
+  background-color: #8c3c40;
+  padding: 10px;
+  cursor: pointer;
+}
+.quizzes-link {
+  text-decoration: none;
+  color: #fff;
+  background-color: #8c6a6c;
+  padding: 10px;
+  border-radius: 5px;
+}

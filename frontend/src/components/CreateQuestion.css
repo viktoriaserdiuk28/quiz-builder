@@ -1,0 +1,52 @@
+.create-question-container {
+  font-family: Poppins, sans-serif;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.create-question-form,
+.create-question-input {
+  display: flex;
+  flex-direction: column;
+}
+.create-question-form {
+  gap: 10px;
+}
+.create-question-container input,
+.create-question-container select {
+  width: 100%;
+  max-width: 600px;
+  padding: 10px;
+  border: 2px solid #8c5053;
+  border-radius: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+.create-question-choice {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.radio-button-choice {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.radio-button-choice input[type="radio"] {
+  width: auto;
+  margin: 0;
+}
+.create-question-container button {
+  padding: 5px 10px;
+  margin: 20px auto;
+  width: 100%;
+  max-width: 150px;
+  border-radius: 10px;
+  background-color: #8c5053;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+.enter-question {
+  margin: 10px 0 10px 0;
+}
